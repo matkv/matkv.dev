@@ -58,7 +58,7 @@
 {{ end }}
 {{ $links = $uniq }}
 
-{{ $manual := index .Site.Data.backlinks $current.RelPermalink }}
+{{ $manual := index hugo.Data.backlinks $current.RelPermalink }}
 
 {{ if or (gt (len $links) 0) $manual }}
 <section class="backlinks">
